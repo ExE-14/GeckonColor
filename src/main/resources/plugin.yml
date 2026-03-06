@@ -1,0 +1,23 @@
+name: GeckoColor
+version: 1.25-FINAL
+main: geckocolor.GeckoColor
+api-version: '1.21'
+commands:
+  geckocolor:
+    description: Manage player name colors
+    usage: /geckoColor <setEffect|def|reload>
+    aliases: [gc]
+
+  color:
+    description: Open color selection GUI
+    usage: /color
+    aliases: [col]
+
+permissions:
+  geckocolor.admin:
+    description: Admin commands
+    default: op
+  geckocolor.color:
+    description: Use color selection GUI
+    default: true
+
